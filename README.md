@@ -1,4 +1,4 @@
-# Android Image Edit: Lightweight Image editing tool
+# NDFD
 
 This app allows you to upload photos and layer them on top of existing images on your phone via drag and drop.
 Originally designed to allow users to drag and drop default moustaches onto their friends photos, 
